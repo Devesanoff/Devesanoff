@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Madaminjon 👋
+Backend developer from Tashkent, working mainly with Go.
 
-<!--
-**Devesanoff/Devesanoff** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Featured projects
+- **[Olympic Accreditation API](https://github.com/Devesanoff/olympic-sport-backend)**: access control with signed QR codes, RBAC and live WebSocket monitoring
+- **[Symbolix.uz](https://github.com/Devesanoff/symbolix.uz)**: Uzbek Cyrillic ↔ Latin and PDF → DOCX converter
+- **[Real Holat](https://github.com/Devesanoff/real-holat-mvp)**: hackathon MVP for reporting local issues on a map
 
-Here are some ideas to get you started:
+## Tech
+Go · PostgreSQL · Redis · Docker · WebSocket · JWT
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Open source
+Contributing to [Meshery](https://github.com/meshery/meshery)
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/madaminjon-esanov)
