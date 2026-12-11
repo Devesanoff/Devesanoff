@@ -1,3 +1,5 @@
+<img src="./madaminjon-typing.gif" alt="Pixel-art developer coding at night in Tashkent" width="100%">
+
 # Hi, I'm Madaminjon 👋
 Backend developer from Tashkent, working mainly with Go.
 
